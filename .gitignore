@@ -1,0 +1,24 @@
+# Virtual environment
+ven/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Raw / intermediate training data (too large for git, see README for sources)
+training/data/raw/
+training/data/final/
+training/data/processed/
+training/data/tech_dataset.jsonl
+training/data/tech_dataset_backup.jsonl
+training/extraction.log
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/

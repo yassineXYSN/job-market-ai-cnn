@@ -1,0 +1,10 @@
+# Neural network training stack
+# Install with: pip install -r requirements_nn.txt
+
+torch>=2.3.0            # PyTorch (install from pytorch.org with CUDA 12.x for RTX 5070)
+numpy>=1.26.0
+scikit-learn>=1.4.0     # metrics helpers
+
+# Already in scripts/requirements.txt:
+# pandas>=2.0.0
+# tqdm>=4.65.0
